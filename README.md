@@ -94,6 +94,42 @@ docker exec -i neo4j_movielens cypher-shell -u neo4j -p password123 < queries/pa
 
 ---
 
+## Скриншоти з Neo4j Browser
+
+Схема графа (`CALL db.schema.visualization()`):
+
+![schema.jpg](screenshots/schema.jpg)
+
+Запит 1 — трилери з середньою оцінкою вище 4.0 (52 фільми, перші 10 рядків):
+
+![query1_thriller.jpg](screenshots/query1_thriller.jpg)
+
+Запит 2 — користувачі з понад 50 п'ятірками (топ-20, перші 10 рядків):
+
+![query2_five_star_users.jpg](screenshots/query2_five_star_users.jpg)
+
+Запит 3 — фільми, які користувачі 1 і 2 оцінили на 4 і вище:
+
+![query3_common_movies.jpg](screenshots/query3_common_movies.jpg)
+
+Запит 4 — середня оцінка за жанрами (перші 10 рядків):
+
+![query4_genres.jpg](screenshots/query4_genres.jpg)
+
+Запит 5 — рекомендації для користувача 1 (перші 10 рядків):
+
+![query5_recommendations.jpg](screenshots/query5_recommendations.jpg)
+
+Запит 6a — найкоротший ланцюжок між користувачами 1 і 2:
+
+![query6a_path_users_1_2.jpg](screenshots/query6a_path_users_1_2.jpg)
+
+Запит 6b — ланцюжок між користувачами 98 і 665, які не мають спільних фільмів:
+
+![query6b_path_users_98_665.jpg](screenshots/query6b_path_users_98_665.jpg)
+
+---
+
 ## Частина 3 — запити (`queries/part3.cypher`)
 
 **Запит 1. Thriller із середнім рейтингом > 4.0.** Старт з вузла `Genre {name:'Thriller'}` (індекс), далі до фільмів і
