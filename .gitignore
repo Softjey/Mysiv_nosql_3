@@ -1,0 +1,5 @@
+__pycache__/
+*.pyc
+ml-1m/
+ml-1m.zip
+import/*.csv
